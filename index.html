@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planora | Simple Pricing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <p class="eyebrow">PLANS THAT GROW WITH YOU</p>
+      <h1>Simple pricing.<br><span>Powerful possibilities.</span></h1>
+      <p class="intro">Choose the plan that fits your work. Upgrade whenever you're ready.</p>
+
+      <div class="billing" aria-label="Billing period">
+        <span id="monthly-label" class="active">Monthly</span>
+        <label class="switch">
+          <input id="billing-toggle" type="checkbox" aria-label="Switch to yearly billing">
+          <span class="slider"></span>
+        </label>
+        <span id="yearly-label">Yearly</span>
+        <span class="save-pill">Save 20%</span>
+      </div>
+    </header>
+
+    <section class="pricing-grid" aria-label="Pricing plans">
+      <article class="plan-card">
+        <div class="plan-top">
+          <p class="plan-name">Starter</p>
+          <p class="plan-desc">For personal projects and getting started.</p>
+          <div class="price"><span class="currency">₹</span><span class="amount" data-monthly="0" data-yearly="0">0</span><span class="period">/ month</span></div>
+          <p class="billing-note">Free forever</p>
+          <a class="plan-button secondary" href="#features">Get started</a>
+        </div>
+        <div class="features">
+          <p class="feature-heading">WHAT'S INCLUDED</p>
+          <ul>
+            <li>✓ 1 workspace</li>
+            <li>✓ Up to 3 projects</li>
+            <li>✓ Basic task management</li>
+            <li>✓ Community support</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="plan-card popular">
+        <div class="ribbon">POPULAR</div>
+        <div class="plan-top">
+          <p class="plan-name">Professional</p>
+          <p class="plan-desc">For individuals ready to do their best work.</p>
+          <div class="price"><span class="currency">₹</span><span class="amount" data-monthly="499" data-yearly="399">499</span><span class="period">/ month</span></div>
+          <p class="billing-note">Billed <span class="billing-cycle">monthly</span></p>
+          <a class="plan-button primary" href="#features">Choose Professional</a>
+        </div>
+        <div class="features">
+          <p class="feature-heading">EVERYTHING IN STARTER, PLUS</p>
+          <ul>
+            <li>✓ Unlimited projects</li>
+            <li>✓ Advanced analytics</li>
+            <li>✓ Custom dashboards</li>
+            <li>✓ Priority email support</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="plan-card best-value">
+        <div class="ribbon value-ribbon">BEST VALUE</div>
+        <div class="plan-top">
+          <p class="plan-name">Business</p>
+          <p class="plan-desc">For teams building something bigger.</p>
+          <div class="price"><span class="currency">₹</span><span class="amount" data-monthly="999" data-yearly="799">999</span><span class="period">/ month</span></div>
+          <p class="billing-note">Billed <span class="billing-cycle">monthly</span></p>
+          <a class="plan-button secondary" href="#features">Choose Business</a>
+        </div>
+        <div class="features">
+          <p class="feature-heading">EVERYTHING IN PROFESSIONAL, PLUS</p>
+          <ul>
+            <li>✓ Up to 10 team members</li>
+            <li>✓ Team collaboration tools</li>
+            <li>✓ Shared workspaces</li>
+            <li>✓ Dedicated support</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <p id="features" class="footnote">All plans include secure access and simple setup. Prices are sample project values for demonstration.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
